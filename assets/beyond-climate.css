@@ -59,21 +59,15 @@ button,select{font:inherit}
 .credo li:nth-child(2)::before{background:#f6eedf;box-shadow:0 0 0 3px rgba(246,238,223,.12)}
 .credo li:nth-child(3)::before{background:var(--rose);box-shadow:0 0 0 3px rgba(241,100,127,.17)}
 .hero__dock{margin-top:auto;padding-top:30px}
-.hero__actions{display:flex;flex-wrap:wrap;align-items:flex-end;gap:10px 12px}
-.field{flex:none;width:176px}
-.field label{display:block;margin:0 0 6px 2px;color:#d9e4e1;font-size:.75rem;font-weight:520;line-height:1.3;letter-spacing:.01em}
-.select{position:relative;display:block}
-.select::after{content:"";position:absolute;right:17px;top:50%;width:7px;height:7px;border-right:1.7px solid #e0ebe7;border-bottom:1.7px solid #e0ebe7;transform:translateY(-68%) rotate(45deg);pointer-events:none}
-.select select{display:block;width:100%;height:52px;padding:0 38px 0 16px;appearance:none;-webkit-appearance:none;border:1px solid #51696d;border-radius:14px;background:#17343a;color:var(--snow);font-family:var(--font);font-size:.94rem;font-weight:520;line-height:1.2;cursor:pointer;transition:border-color .2s,background-color .2s}
-.select select:hover{border-color:#8da6a7;background:#193a41}
-.select select option{background:var(--ink);color:var(--snow)}
-.download{display:inline-flex;align-items:center;justify-content:center;gap:9px;height:52px;padding:0 19px;border:1px solid #78565e;border-radius:14px;background:#3b2b33;color:#f2d2cf;font-family:var(--font);font-size:.95rem;font-weight:600;line-height:1.2;letter-spacing:-.007em;cursor:not-allowed}
-.download .icon{opacity:.8}
+.hero__actions{display:flex;flex-wrap:wrap;align-items:center;gap:10px 12px}
+.version{margin:0 4px 0 2px;color:#d9e4e1;font-size:.75rem;font-weight:520;line-height:1.4;letter-spacing:.01em;white-space:nowrap}
+.download{display:inline-flex;align-items:center;justify-content:center;gap:9px;height:52px;padding:0 20px;border:1px solid #ff9aac;border-radius:14px;background:var(--rose);color:#201014;font-family:var(--font);font-size:.95rem;font-weight:650;line-height:1.2;letter-spacing:-.007em;text-decoration:none;cursor:pointer;box-shadow:0 8px 24px rgba(241,100,127,.2);transition:background-color .2s var(--ease),border-color .2s var(--ease),box-shadow .2s var(--ease)}
+.download:hover{background:#ff8398;border-color:#ffbdc8;box-shadow:0 10px 28px rgba(241,100,127,.3)}
+.download:active{background:#e7526d;border-color:#f1647f}
+.download .icon{opacity:1;stroke-width:2}
 .github{display:inline-flex;align-items:center;gap:6px;height:52px;padding:0 5px;color:#f4f0e5;font-size:.93rem;font-weight:550;line-height:1.2;text-decoration:none;border-bottom:1px solid transparent;transition:border-color .2s,color .2s}
 .github:hover{color:#fff;border-bottom-color:var(--rose)}
 .github .icon{width:1.05em;height:1.05em;stroke-width:1.7}
-.release{display:flex;align-items:center;gap:8px;margin:12px 0 0;color:#d4e0dd;font-size:.83rem;font-weight:460;line-height:1.45}
-.release>span{flex:none;width:7px;height:7px;border-radius:50%;background:var(--rose)}
 
 /* Bento: механики */
 .bento{display:flex;flex-direction:column;gap:16px;width:min(calc(100% - 24px),1440px);margin:0 auto;padding:16px 0 36px}
@@ -365,7 +359,6 @@ button,select{font:inherit}
 }
 @media(max-width:560px){
  .hero__actions{display:grid;grid-template-columns:1fr;align-items:stretch;gap:10px}
- .field{width:100%}
  .download{width:100%}
  .github{justify-self:start;height:auto;padding:9px 4px 7px}
  .hud{--hs:2.0}
@@ -443,6 +436,6 @@ button,select{font:inherit}
  html{scroll-behavior:auto}
  .hero__snow{display:none}
  .hero__art{transform:none!important;transition:none}
- .top-nav a,.select select,.github{transition:none}
+ .top-nav a,.download,.github{transition:none}
  .snowflake{animation:none}
 }
